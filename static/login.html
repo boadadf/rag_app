@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login - project AI Assistant</title>
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            margin:40px;
+        }
+
+        .login-box{
+            width:320px;
+            padding:20px;
+            border:1px solid #ccc;
+            border-radius:8px;
+            background:#f9f9f9;
+        }
+
+        input{
+            width:100%;
+            padding:8px;
+            margin-top:8px;
+            margin-bottom:12px;
+            box-sizing:border-box;
+        }
+
+        button{
+            padding:8px 16px;
+        }
+    </style>
+</head>
+<body>
+    <div class="login-box">
+        <h2>project AI Assistant Login</h2>
+
+        <form method="post" action="/login">
+            <label>Username</label>
+            <input type="text" name="username" required />
+
+            <label>Password</label>
+            <input type="password" name="password" required />
+
+            <button type="submit">Login</button>
+        </form>
+    </div>
+</body>
+</html>
